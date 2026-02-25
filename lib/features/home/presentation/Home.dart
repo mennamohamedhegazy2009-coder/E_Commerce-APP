@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:animate_do/animate_do.dart';
-import 'package:flutter_application_1/prodact%20model.dart';
+import 'package:flutter_application_1/core/theme/app_color.dart';
+import 'package:flutter_application_1/features/search/data/prodact%20model.dart';
 
 
 class HomeScreen extends StatelessWidget {
@@ -72,7 +73,7 @@ class HomeScreen extends StatelessWidget {
               icon: Icon(Icons.search, color: Colors.grey),
               hintText: "Search any Product...",
               border: InputBorder.none,
-              suffixIcon: Icon(Icons.mic_none, color: Colors.grey),
+              suffixIcon: Icon(Icons.mic_none, color: AppColor.textSecondary),
             ),
           ),
         ),

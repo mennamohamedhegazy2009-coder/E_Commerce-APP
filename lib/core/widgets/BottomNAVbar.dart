@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:curved_navigation_bar/curved_navigation_bar.dart';
-import 'package:flutter_application_1/Home.dart';
-import 'package:flutter_application_1/cartscreen.dart';
-import 'package:flutter_application_1/Favoritescreen.dart';
-import 'package:flutter_application_1/searshscreen.dart'; 
-import 'package:flutter_application_1/setting.dart';
+import 'package:flutter_application_1/features/home/presentation/Home.dart';
+import 'package:flutter_application_1/features/cart/presentation/cartscreen.dart';
+import 'package:flutter_application_1/features/favourite/presentation/Favoritescreen.dart';
+import 'package:flutter_application_1/features/search/presentation/searshscreen.dart'; 
+import 'package:flutter_application_1/features/setting/presentation/setting.dart';
 
 class BottomNavBar extends StatefulWidget {
   const BottomNavBar({super.key});

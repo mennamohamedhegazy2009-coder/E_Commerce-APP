@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/checkout.dart';
-import 'package:flutter_application_1/detailsof%20payment.dart'; 
+import 'package:flutter_application_1/features/cart/presentation/checkout.dart';
+import 'package:flutter_application_1/features/cart/presentation/detailsof%20payment.dart'; 
 
 class ShoppingBagScreen extends StatelessWidget {
   const ShoppingBagScreen({super.key});
